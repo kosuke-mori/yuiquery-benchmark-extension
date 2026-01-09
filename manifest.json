@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "YuiQuery Benchmark",
+  "version": "1.0.0",
+  "description": "Benchmarking tool for YuiQuery evaluation studies - replaces Excel-based workflow",
+
+  "permissions": [
+    "storage",
+    "sidePanel",
+    "activeTab"
+  ],
+
+  "host_permissions": [
+    "https://*.yuiquery.com/*",
+    "https://*.yuimedi.com/*"
+  ],
+
+  "background": {
+    "service_worker": "src/background/index.ts",
+    "type": "module"
+  },
+
+  "side_panel": {
+    "default_path": "src/sidepanel/index.html"
+  },
+
+  "action": {
+    "default_icon": {
+      "16": "public/icons/icon-16.png",
+      "48": "public/icons/icon-48.png",
+      "128": "public/icons/icon-128.png"
+    },
+    "default_title": "YuiQuery Benchmark"
+  },
+
+  "icons": {
+    "16": "public/icons/icon-16.png",
+    "48": "public/icons/icon-48.png",
+    "128": "public/icons/icon-128.png"
+  }
+}
